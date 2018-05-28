@@ -9,3 +9,4 @@
   * [Adding Elements to the Page](https://github.com/Wappler/docs/wiki/Add-Elements-to-the-Page)
   * [Duplicating Elements](https://github.com/Wappler/docs/wiki/Duplicating-Elements)
   * [Deleting Elements](https://github.com/Wappler/docs/wiki/Deleting-Elements)
+  * [https://github.com/Wappler/docs/wiki/Adding-Class-or-ID](Adding Class or Id)
