@@ -1,1 +1,1 @@
-* [aaa](https://github.com/Wappler/docs/wiki/Getting-Started)
+* [Getting Started](https://github.com/Wappler/docs/wiki/Getting-Started)
