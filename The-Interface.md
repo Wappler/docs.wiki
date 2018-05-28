@@ -10,7 +10,12 @@ The toolbar on the left contains buttons which allow you to open/close the File 
 
 ***
 
-The top toolbar contains tools and options for changing between Design and Code view, changing screen size options and Undo/Redo buttons.
+The top toolbar contains tools and options for changing between Design and Code view, changing screen size options and Undo/Redo buttons:
+
+![](https://github.com/Wappler/docs/blob/master/img/wappler_top.jpg)
+
+***
+
 
 The right panel allows you to select an element and edit its properties using the dedicated smart properties inspector or the Visual CSS Editor. Also you can add, delete, duplicate or remove elements here using the App Structure tree or DOM tree.
 
