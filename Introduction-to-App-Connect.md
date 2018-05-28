@@ -1,0 +1,3 @@
+App Connect is a high performance front-end framework powerful just as React, Angular and VueJS but much easier to use due to its custom component structure and HTML5 Attributes binding. It comes with many custom components, like slideshows, galleries, animations and many more which you can insert on your page and customize as you like. Also it is fully visual, thanks to the Wappler integration – so no coding is required!
+
+![](https://github.com/Wappler/docs/blob/master/img/wappler_app_connect.jpg)
