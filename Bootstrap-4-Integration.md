@@ -7,4 +7,4 @@ No more searching the correct Bootstrap 4 class in the Bootstrap documentation -
 
 Style the selected elements using the properties inspector, which shows all the properties for the selected component.
 
-![](https://github.com/Wappler/docs/blob/master/img/bootstrap4_2.jpg)
+![](https://github.com/Wappler/docs/blob/master/img/bootsrtrap4_2.jpg)
