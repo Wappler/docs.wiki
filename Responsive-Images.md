@@ -2,7 +2,7 @@ Adding responsive images in your Bootstrap 4 layout is another easy thing to do 
 
 ![](https://github.com/Wappler/docs/blob/master/img/img_fluid_1.jpg)
 
-Click the Basic category(2):
+Click the Basic category (2):
 
 ![](https://github.com/Wappler/docs/blob/master/img/img_fluid_2.jpg)
 
