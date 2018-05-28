@@ -1,4 +1,4 @@
-In order to add Bootstrap 4 on your page, select the Frameworks menu (1) and click Bootstrap 4 (2).
+In order to add Bootstrap 4 on your page, select the Frameworks menu (1) and click Bootstrap 4 (2). You will see a confirmation message, once it is added on your page.
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_include.jpg)
 
