@@ -6,6 +6,6 @@ In order to use the latest version of Wappler, you must be running so Windows 7 
 ## Downloading Wappler
 Wappler can be downloaded for free from [Wappler Download Page](https://wappler.io/download).
 
-## Creating an Account
+## Registration
 
 In order to use Wappler, you need to register on [community.wappler.io](https://community.wappler.io). Then use the same account when asked to log in when Wappler starts.
