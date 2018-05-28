@@ -5,6 +5,6 @@ No more searching the correct Bootstrap 4 class in the Bootstrap documentation -
 
 ***
 
-Style the selected elements using the properties inspector, which shows all the properties for the selected component.
+Style the selected element using the properties inspector, which shows all the properties for your selection. Change colors, borders, margins and padding in a few clicks.
 
 ![](https://github.com/Wappler/docs/blob/master/img/bootsrtrap4_2.jpg)
