@@ -10,4 +10,4 @@ The right panel allows you to select an element and edit its properties using th
 
 At the bottom of the screen you will find the publish panel and the console. Here you can define your project settings, targets, server model settings and publish it to multiple targets.
 
-The most important part of Wappler screen is in the middle, where you see your design rendered. Here you can see how your website or mobile app looks, you can add elements (inside, before or after) the selected element, duplicate whole blocks of content or delete anything from the page or app layout.
+The most important part of Wappler screen is in the middle, where you see your design rendered. Here you can see how your website or mobile app looks, you can visually add elements (inside, before or after) the selected element, duplicate whole blocks of content or delete anything from the page or app layout.
