@@ -7,5 +7,5 @@
   * [Adding App Connect](https://github.com/Wappler/docs/wiki/Adding-App-Connect)
   * [Adding Bootstrap 4](https://github.com/Wappler/docs/wiki/Adding-Bootstrap-4)
   * [Adding Elements to the Page](https://github.com/Wappler/docs/wiki/Add-Elements-to-the-Page)
-  * [Duplicating Existing Element](https://github.com/Wappler/docs/wiki/Duplicating-Elements)
+  * [Duplicating Elements](https://github.com/Wappler/docs/wiki/Duplicating-Elements)
   * [Deleting Elements](https://github.com/Wappler/docs/wiki/Deleting-Elements)
