@@ -2,4 +2,5 @@
 * [Getting Started](https://github.com/Wappler/docs/wiki/Getting-Started)
   * [The Interface](https://github.com/Wappler/docs/wiki/The-Interface)
   * [App Connect Introduction](https://github.com/Wappler/docs/wiki/Introduction-to-App-Connect)
+  * [Bootstrap 4 Integration](https://github.com/Wappler/docs/wiki/Bootstrap-4-Integration)
 * [How to Guides](https://github.com/Wappler/docs/wiki/How-to-Guides)
