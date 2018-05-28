@@ -10,3 +10,4 @@
   * [Duplicating Elements](https://github.com/Wappler/docs/wiki/Duplicating-Elements)
   * [Deleting Elements](https://github.com/Wappler/docs/wiki/Deleting-Elements)
   * [Adding Class or Id](https://github.com/Wappler/docs/wiki/Adding-Class-or-ID)
+  * [Margin and Padding](https://github.com/Wappler/docs/wiki/Margin-and-Padding)
