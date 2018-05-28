@@ -1,4 +1,4 @@
-Welcome to Wappler documentation. Here you can find everything you need to know about the app, its features and how to use them. Getting started with Wappler is really easy and it won’t take long to learn the basics. 
+Getting started with Wappler is really easy and it won’t take long to learn the basics. 
 
 ## Minimum Requirements
 In order to use the latest version of Wappler, you must be running so Windows 7 64bit or newer, Mac OSX 10.9 64bit or newer, or Linux 64bit.
