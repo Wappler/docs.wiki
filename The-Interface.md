@@ -2,7 +2,12 @@ Wappler's interface is minimal and easy to navigate and use.
 
 ![wappler UI](https://github.com/Wappler/docs/blob/master/img/wappler_ui.jpg)
 
+***
+
 The toolbar on the left contains buttons which allow you to open/close the File Manager, Server Connect and Find & Replace panels located at the top and Project Manager, Options and Your Account details at the bottom.
+![](https://github.com/Wappler/docs/blob/master/img/wappler_left.jpg)
+
+***
 
 The top toolbar contains tools and options for changing between Design and Code view, changing screen size options and Undo/Redo buttons.
 
