@@ -26,7 +26,7 @@ Your project is now loaded in Wappler, so let's create a file. Open the File Man
 
 ![](https://github.com/Wappler/docs/blob/master/img/project_7.jpg)
 
-And create a new file:
+And create a new HTML file. We will call it index.html:
 
 ![](https://github.com/Wappler/docs/blob/master/img/project_8.jpg)
 
