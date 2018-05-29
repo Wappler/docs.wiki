@@ -12,3 +12,4 @@
   * [Adding Class or Id](https://github.com/Wappler/docs/wiki/Adding-Class-or-ID)
   * [Margin and Padding](https://github.com/Wappler/docs/wiki/Margin-and-Padding)
   * [Responsive Images](https://github.com/Wappler/docs/wiki/Responsive-Images)
+* [Project Manager](https://github.com/Wappler/docs/wiki/Project-Manager)
