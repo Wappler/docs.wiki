@@ -13,3 +13,5 @@
   * [Margin and Padding](https://github.com/Wappler/docs/wiki/Margin-and-Padding)
   * [Responsive Images](https://github.com/Wappler/docs/wiki/Responsive-Images)
 * [Project Manager](https://github.com/Wappler/docs/wiki/Project-Manager)
+  * [Creating New Project](https://github.com/Wappler/docs/wiki/Creating-New-Project)
+
