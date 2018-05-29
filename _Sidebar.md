@@ -15,4 +15,5 @@
 * [Project Manager](https://github.com/Wappler/docs/wiki/Project-Manager)
   * [Creating New Project](https://github.com/Wappler/docs/wiki/Creating-New-Project)
   * [Switching Projects](https://github.com/Wappler/docs/wiki/Changing-Projects)
+  * [Removing Projects](https://github.com/Wappler/docs/wiki/Removing-Projects)
 
