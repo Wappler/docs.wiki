@@ -16,4 +16,5 @@
   * [Creating New Project](https://github.com/Wappler/docs/wiki/Creating-New-Project)
   * [Switching Projects](https://github.com/Wappler/docs/wiki/Changing-Projects)
   * [Removing Projects](https://github.com/Wappler/docs/wiki/Removing-Projects)
+* [Bootstrap 4 Visual Designer](https://github.com/Wappler/docs/wiki/Bootstrap-4-Visual-Designer)
 
