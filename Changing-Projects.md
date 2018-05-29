@@ -1,4 +1,4 @@
-There are two ways of changing the projects you are working on in Wappler.
+There are two ways of changing the project you are working on in Wappler.
 
 1. You can open the Project Manager and select the project you want to open:
 
