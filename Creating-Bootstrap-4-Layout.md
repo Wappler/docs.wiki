@@ -24,6 +24,26 @@ And select column:
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_6.jpg)
 
-And now we have the column inserted in the row, on our page. You can see the column bot on the page, and in the App Structure Tree. Select it by clicking it either in Design view or in the App Structure tree.
+And now we have the column inserted in the row, on our page. You can see the column bot on the page, and in the App Structure Tree. Select it by clicking it either in Design view or in the App Structure tree:
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_8.jpg)
+
+In order to change the default column size check the properties inspector and under Column Properties (1) you will see the Column Sizing options (2). Here you can assign different column sizes for all device sizes or define a specific size for each of them: 
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_13.jpg)
+
+We set the default size to 12. This means that if no specific size is defined for any of the screen sizes the column will always take 100% of the row width:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_9.jpg)
+
+However we want to have the column width to change on tablet devices. Click the tablet size:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_10.jpg)
+
+And change the size to 6:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_11.jpg)
+
+We do the same for the large devices, such as laptops and computers but set the size to 4 for them:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_12.jpg)
