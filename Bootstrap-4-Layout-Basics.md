@@ -64,4 +64,4 @@ We just duplicate the current column and you can see the new column in Design Vi
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_20.jpg)
 
-This way you can add as many containres, with rows containing columns, as you need for your page layout.
+This way you can add as many containers with rows and columns, as you need for your page layout.
