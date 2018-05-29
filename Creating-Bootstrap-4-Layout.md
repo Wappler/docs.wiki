@@ -36,14 +36,4 @@ We set the default size to 12. This means that if no specific size is defined fo
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_9.jpg)
 
-However we want to have the column width to change on tablet devices. Click the tablet size:
-
-![](https://github.com/Wappler/docs/blob/master/img/bs4_10.jpg)
-
-And change the size to 6:
-
-![](https://github.com/Wappler/docs/blob/master/img/bs4_11.jpg)
-
-We do the same for the large devices, such as laptops and computers but set the size to 4 for them:
-
-![](https://github.com/Wappler/docs/blob/master/img/bs4_12.jpg)
+However if you wan want to have the column width to change on different devices, click on the device icons, and set specific column sizes for each of them:
