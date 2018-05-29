@@ -52,7 +52,7 @@ And select paragraph:
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_17.jpg)
 
-Double click and edit the paragraph. Add whatever text you like:
+Double click and edit the paragraph - just add whatever text you like inside.
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_18.jpg)
 
