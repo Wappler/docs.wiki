@@ -39,3 +39,29 @@ We set the default size to 12. This means that if no specific size is defined fo
 However if you wan want to have the column width to change on different devices, click on the device icons (1) and set specific column sizes (2) for each of them:
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_14.jpg)
+
+You can nest your content inside the columns. Let's add something simple inside. Click the add inside button:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_15.jpg)
+
+Open the basic elements category:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_16.jpg)
+
+And select paragraph:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_17.jpg)
+
+Double click and edit the paragraph. Add whatever text you like:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_18.jpg)
+
+You can add more columns, inside the row either by selecting the Insert After button (1) or by duplicating the current column, its properties and its contents using the Duplicate button (2):
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_19.jpg)
+
+We just duplicate the current column and you can see the new column in Design View and in the App Structure tree:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_20.jpg)
+
+This way you can add as many containres, with rows containing columns, as you need for your page layout.
