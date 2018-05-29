@@ -36,4 +36,6 @@ We set the default size to 12. This means that if no specific size is defined fo
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_9.jpg)
 
-However if you wan want to have the column width to change on different devices, click on the device icons, and set specific column sizes for each of them:
+However if you wan want to have the column width to change on different devices, click on the device icons (1) and set specific column sizes (2) for each of them:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_14.jpg)
