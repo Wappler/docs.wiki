@@ -24,6 +24,6 @@ And select column:
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_6.jpg)
 
-And now we have the column inserted in the row, on our page. Select the column we added:
+And now we have the column inserted in the row, on our page. You can see the column bot on the page, and in the App Structure Tree. Select it by clicking it either in Design view or in the App Structure tree.
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_7.jpg)
