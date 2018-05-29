@@ -24,4 +24,6 @@ And select column:
 
 ![](https://github.com/Wappler/docs/blob/master/img/bs4_6.jpg)
 
-And now we have the column inserted in the row, on our page.
+And now we have the column inserted in the row, on our page. Select the column we added:
+
+![](https://github.com/Wappler/docs/blob/master/img/bs4_7.jpg)
