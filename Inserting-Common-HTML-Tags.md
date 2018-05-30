@@ -18,7 +18,7 @@ In the DOM Tree click on the span tag and in the Properties Inspector, in the Te
 
 ![](https://github.com/Wappler/docs/blob/master/img/span_5.jpg)
 
-Then add a class if you need to style it further:
+Then add a class if you need to style it further. You can see your changes immediately in Design View:
 
 ![](https://github.com/Wappler/docs/blob/master/img/span_6.jpg)
 
