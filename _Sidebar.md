@@ -3,6 +3,7 @@
   * [The Interface](https://github.com/Wappler/docs/wiki/The-Interface)
   * [App Connect Introduction](https://github.com/Wappler/docs/wiki/Introduction-to-App-Connect)
   * [Bootstrap 4 Integration](https://github.com/Wappler/docs/wiki/Bootstrap-4-Integration)
+  * [CSS Designer]
 * [How-to Guides](https://github.com/Wappler/docs/wiki/How-to-Guides)
   * [Adding App Connect](https://github.com/Wappler/docs/wiki/Adding-App-Connect)
   * [Adding Bootstrap 4](https://github.com/Wappler/docs/wiki/Adding-Bootstrap-4)
