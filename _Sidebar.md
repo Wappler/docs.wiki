@@ -12,6 +12,7 @@
   * [Adding Class or Id](https://github.com/Wappler/docs/wiki/Adding-Class-or-ID)
   * [Margin and Padding](https://github.com/Wappler/docs/wiki/Margin-and-Padding)
   * [Responsive Images](https://github.com/Wappler/docs/wiki/Responsive-Images)
+  * [Drag & Drop Elements](https://github.com/Wappler/docs/wiki/Drag-Elements)
   * [Inserting Common HTML Tags](https://github.com/Wappler/docs/wiki/Inserting-Common-HTML-Tags)
 * [Project Manager](https://github.com/Wappler/docs/wiki/Project-Manager)
   * [Creating New Project](https://github.com/Wappler/docs/wiki/Creating-New-Project)
