@@ -21,4 +21,6 @@
   * [Layout Basics](https://github.com/Wappler/docs/wiki/Bootstrap-4-Layout-Basics)
   * [Creating Navbar](https://github.com/Wappler/docs/wiki/Creating-Navbar)
   * [Using Cards](https://github.com/Wappler/docs/wiki/Cards)
+  * [Working with Forms](https://github.com/Wappler/docs/wiki/Bootstrap-4-Forms)
+  * [Using Modals](https://github.com/Wappler/docs/wiki/Bootstrap-4-Modals)
 
