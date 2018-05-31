@@ -37,7 +37,7 @@ You can add some content in the footer, just click the add inside button:
 
 ![](https://github.com/Wappler/docs/blob/master/img/card_9.jpg)
 
-Editing a card and its element properties is easy. Just select the card (or any of its elements) and you will see all of the available properties in the properties inspector:
+Editing a card and its elements' properties is easy. Just select the card (or any of its elements) and you will see all of the available properties in the properties inspector:
 
 ![](https://github.com/Wappler/docs/blob/master/img/card_11.jpg)
 
