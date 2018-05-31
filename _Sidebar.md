@@ -19,4 +19,5 @@
   * [Removing Projects](https://github.com/Wappler/docs/wiki/Removing-Projects)
 * [Bootstrap 4 Visual Designer](https://github.com/Wappler/docs/wiki/Bootstrap-4-Visual-Designer)
   * [Layout Basics](https://github.com/Wappler/docs/wiki/Bootstrap-4-Layout-Basics)
+  * [Creating Navbar](https://github.com/Wappler/docs/wiki/Creating-Navbar)
 
