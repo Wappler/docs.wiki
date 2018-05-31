@@ -20,5 +20,5 @@
 * [Bootstrap 4 Visual Designer](https://github.com/Wappler/docs/wiki/Bootstrap-4-Visual-Designer)
   * [Layout Basics](https://github.com/Wappler/docs/wiki/Bootstrap-4-Layout-Basics)
   * [Creating Navbar](https://github.com/Wappler/docs/wiki/Creating-Navbar)
-  * [Cards](https://github.com/Wappler/docs/wiki/Cards)
+  * [Using Cards](https://github.com/Wappler/docs/wiki/Cards)
 
