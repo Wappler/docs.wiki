@@ -4,6 +4,7 @@
   * [App Connect Introduction](https://github.com/Wappler/docs/wiki/Introduction-to-App-Connect)
   * [Bootstrap 4 Integration](https://github.com/Wappler/docs/wiki/Bootstrap-4-Integration)
   * [Smart CSS Designer](https://github.com/Wappler/docs/wiki/Using-CSS-Designer)
+  * [DOM Tree](https://github.com/Wappler/docs/wiki/DOM-Tree)
 * [How-to Guides](https://github.com/Wappler/docs/wiki/How-to-Guides)
   * [Adding App Connect](https://github.com/Wappler/docs/wiki/Adding-App-Connect)
   * [Adding Bootstrap 4](https://github.com/Wappler/docs/wiki/Adding-Bootstrap-4)
