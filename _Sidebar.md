@@ -29,4 +29,5 @@
 * [Server-side Components](https://github.com/Wappler/docs/wiki/Server-Side-Components)
   * [Connecting to a Database](https://github.com/Wappler/docs/wiki/Connecting-to-a-Database)
   * [Creating Database Queries](https://github.com/Wappler/docs/wiki/Creating-Database-Queries)
+  * [Binding Data on the Page](https://github.com/Wappler/docs/wiki/Displaying-Dynamic-Data-on-your-Pages)
 
