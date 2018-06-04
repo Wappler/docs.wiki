@@ -26,4 +26,5 @@
   * [Using Cards](https://github.com/Wappler/docs/wiki/Cards)
   * [Working with Forms](https://github.com/Wappler/docs/wiki/Bootstrap-4-Forms)
   * [Using Modals](https://github.com/Wappler/docs/wiki/Bootstrap-4-Modals)
+* [Server-side Components](https://github.com/Wappler/docs/wiki/Server-Side-Components)
 
