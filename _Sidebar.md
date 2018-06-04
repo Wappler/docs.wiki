@@ -28,4 +28,5 @@
   * [Using Modals](https://github.com/Wappler/docs/wiki/Bootstrap-4-Modals)
 * [Server-side Components](https://github.com/Wappler/docs/wiki/Server-Side-Components)
   * [Connecting to a Database](https://github.com/Wappler/docs/wiki/Connecting-to-a-Database)
+  * [Creating Database Queries](https://github.com/Wappler/docs/wiki/Creating-Database-Queries)
 
