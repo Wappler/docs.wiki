@@ -73,3 +73,21 @@ Then the database options will be displayed. Enter the sever address, port, user
 ![](https://github.com/Wappler/docs/blob/master/img/db_21.jpg)
 
 You can test the connection by clicking the Test Connection button. If everything is OK you will see the Connection OK notification:
+
+![](https://github.com/Wappler/docs/blob/master/img/db_22.jpg)
+
+Click the Save button, in order to apply the connection settings:
+
+![](https://github.com/Wappler/docs/blob/master/img/db_23.jpg)
+
+You can see your connection in the server action. The blue link button after the connection name means that this connection is linked to your current site and you can reuse it in all of your action files by just loading it using the folder button:
+
+![](https://github.com/Wappler/docs/blob/master/img/db_24.jpg)
+
+Click the Save button in order to save your server action:
+
+![](https://github.com/Wappler/docs/blob/master/img/db_25.jpg)
+
+You will see a notification saying that the server action has been successfully saved:
+
+![](https://github.com/Wappler/docs/blob/master/img/db_26.jpg)
