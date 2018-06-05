@@ -92,4 +92,4 @@ You will see a notification saying that the server action has been successfully 
 
 ![](https://github.com/Wappler/docs/blob/master/img/db_26.jpg)
 
-Learn how to setup a database query using this database connection: [CREATING DATABASE QUERIES](https://github.com/Wappler/docs/wiki/Creating-Database-Queries)
+NEXT: [Learn how to setup a database query using this database connection](https://github.com/Wappler/docs/wiki/Creating-Database-Queries)
