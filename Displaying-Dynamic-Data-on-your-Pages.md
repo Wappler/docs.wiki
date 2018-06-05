@@ -1,1 +1,1 @@
-![](https://github.com/Wappler/docs/blob/master/img/query_1.jpg)
+Dynamic data binding with AC
