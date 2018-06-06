@@ -75,5 +75,9 @@ You can preview your query results by selecting the server action and then click
 
 ![](https://github.com/Wappler/docs/blob/master/img/query_21.jpg)
 
+The results will be loaded in your browser:
+
+![](https://github.com/Wappler/docs/blob/master/img/query_22.jpg)
+
 
 NEXT: [Learn how to bind the data on your page](https://github.com/Wappler/docs/wiki/Displaying-Dynamic-Data-on-your-Pages)
