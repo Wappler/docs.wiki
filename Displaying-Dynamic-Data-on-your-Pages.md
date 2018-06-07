@@ -40,3 +40,39 @@ Then, we select Table Body (1) in App Structure and click the Make Repeat Childr
 
 ![](https://github.com/Wappler/docs/blob/master/img/bind_10.jpg)
 
+Then, choose an expression for the repeater:
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_11.jpg)
+
+The expression should be the database query in your server action - the one we included on the page. So select the query and then click select.
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_12.jpg)
+
+You see the table rows are repeated as many times as records are returned. Table cells have static data, so let's bind the dynamic data instead. You can do this in two ways - one is to double click in the table cell and select the text:
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_13.jpg)
+
+And then click the dynamic data button:
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_14.jpg)
+
+Then under the repeat component select the binding which you want to insert in this cell:
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_15.jpg)
+
+You can see your data rendered immediately:
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_16.jpg)
+
+The other way is to select the cell in the App Structure, and then use the dynamic data picker for Text:
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_17.jpg)
+
+Then just select the binding you need here, and click Select:
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_18.jpg)
+
+Do this for all of your table cells. Once you finish binding the data, you will see it rendered in Design View:
+
+![](https://github.com/Wappler/docs/blob/master/img/bind_19.jpg)
+
