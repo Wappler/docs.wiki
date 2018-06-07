@@ -76,3 +76,4 @@ Do this for all of your table cells. Once you finish binding the data, you will 
 
 ![](https://github.com/Wappler/docs/blob/master/img/bind_19.jpg)
 
+NEXT: [Learn how format dynamic data](https://github.com/Wappler/docs/wiki/Formatting-Data)
