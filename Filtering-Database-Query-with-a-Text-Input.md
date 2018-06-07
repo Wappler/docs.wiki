@@ -60,7 +60,10 @@ When the data picker dialog appears, find the text input and select its value (1
 
 ![](https://github.com/Wappler/docs/blob/master/img/filter_14.jpg)
 
-Save your page and you are done.
-Now you have a field which filters the data as you type:
+Save your page and you are done:
 
 ![](https://github.com/Wappler/docs/blob/master/img/filter_15.jpg) 
+
+Now you have a field which filters the data as you type:
+
+![](https://github.com/Wappler/docs/blob/master/img/filter_16.jpg) 
