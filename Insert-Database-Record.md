@@ -1,4 +1,4 @@
-Creating an insert record form with Wappler is an easy task, as it generates it for you.
+Creating an insert record form with Wappler is an easy task as Wappler generates the form for you.
 The first thing you need to do is to create a server action, so open the Server Connect panel:
 
 ![](https://github.com/Wappler/docs/blob/master/img/insert_1.jpg)
