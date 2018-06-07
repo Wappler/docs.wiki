@@ -32,4 +32,5 @@
   * [Creating Database Queries](https://github.com/Wappler/docs/wiki/Creating-Database-Queries)
   * [Binding Data on the Page](https://github.com/Wappler/docs/wiki/Displaying-Dynamic-Data-on-your-Pages)
   * [Formatting Dynamic Data](https://github.com/Wappler/docs/wiki/Formatting-Data)
+  * [Filter Data with Text Input](https://github.com/Wappler/docs/wiki/Filtering-Database-Query-with-a-Text-Input)
   * [Insert Database Records](https://github.com/Wappler/docs/wiki/Insert-Database-Record)
