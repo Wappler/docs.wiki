@@ -38,4 +38,5 @@
   * [Setup Site Security](https://github.com/Wappler/docs/wiki/Setting-Site-Security-Settings)
   * [Create Log In Page](https://github.com/Wappler/docs/wiki/Create-Log-In-Page)
   * [Restrict Access To Pages](https://github.com/Wappler/docs/wiki/Restrict-Access-To-Pages)
+  * [Secure the Server Actions](https://github.com/Wappler/docs/wiki/Secure-Data-APIs)
   * [Log Out Users](https://github.com/Wappler/docs/wiki/Log-Out-Users)
