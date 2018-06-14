@@ -32,4 +32,4 @@ Then select a page, where the unauthorized(with no access permissions) users sho
 
 Click OK and you are done. Your page is now fully secured and cannot be accessed from not-authorized users.
 
-NEXT: Learn how to log users out, using a Log Out button.
+NEXT: [Learn how to secure your Server Actions.](https://github.com/Wappler/docs/wiki/Secure-Data-APIs)
