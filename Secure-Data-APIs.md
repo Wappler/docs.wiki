@@ -45,3 +45,5 @@ Save your server action:
 ![](https://github.com/Wappler/docs/blob/master/img/restrictApi_11.jpg)
 
 And you are done. You won't be able to preview the server action results (using the preview in browser button) as you are not logged in.
+
+NEXT: [Learn how to log out users using a button.](https://github.com/Wappler/docs/wiki/Log-Out-Users)
