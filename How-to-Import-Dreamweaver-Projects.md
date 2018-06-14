@@ -1,0 +1,1 @@
+[Export your Dreamweaver projects as STE files](https://helpx.adobe.com/in/dreamweaver/using/import-export-dreamweaver-site-settings.html) and drop them on top of the Wappler Project Managerand they will be instantly imported including FTP details and passwords.
