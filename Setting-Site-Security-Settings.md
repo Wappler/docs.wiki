@@ -136,4 +136,4 @@ Select Yes when the notification appears:
 
 And Save your action file. You are done, now you can use this security provide to log users in, protect your data APIs and protect your pages.
 
-NEXT: Learn how to create a login page and redirect users after they log in successfully.
+NEXT: [Learn how to create a login page and redirect users after they log in successfully.](https://github.com/Wappler/docs/wiki/Create-Log-In-Page) 
