@@ -35,3 +35,4 @@
   * [Filter Data with Text Input](https://github.com/Wappler/docs/wiki/Filtering-Database-Query-with-a-Text-Input)
   * [Insert Database Records](https://github.com/Wappler/docs/wiki/Insert-Database-Record)
 * [Security & Login](https://github.com/Wappler/docs/wiki/Security-and-Login)
+  * [Setup Site Security](https://github.com/Wappler/docs/wiki/Setting-Site-Security-Settings)
