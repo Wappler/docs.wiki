@@ -122,4 +122,4 @@ Enter the alert text wrapped in single quotes, like "Wrong login details!":
 
 And you are done! If the user provides correct login details he will be redirected and if the login details are wrong the alert will be displayed.
 
-NEXT: Learn how to protect your pages and redirect unauthorized or not logged in users.
+NEXT: [Learn how to protect your pages and redirect unauthorized or not logged in users.](https://github.com/Wappler/docs/wiki/Restrict-Access-To-Pages)
