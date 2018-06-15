@@ -131,4 +131,3 @@ Then, when the user logs in he will see his details:
 
 ![](https://github.com/Wappler/docs/blob/master/img/udata_35.jpg)
 
-NEXT: Learn how to toggle elements on the page based on security level.
