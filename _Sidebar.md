@@ -40,3 +40,4 @@
   * [Restrict Access To Pages](https://github.com/Wappler/docs/wiki/Restrict-Access-To-Pages)
   * [Secure the Server Actions](https://github.com/Wappler/docs/wiki/Secure-Data-APIs)
   * [Log Out Users](https://github.com/Wappler/docs/wiki/Log-Out-Users)
+  * [Get Logged User Details](https://github.com/Wappler/docs/wiki/Getting-Logged-User-Details)
