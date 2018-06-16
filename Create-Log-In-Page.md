@@ -1,4 +1,4 @@
-Now after you added the security provide in your server action let's add the login functionality. Right click the security provider step (doesn't matter which security provider type you are using):
+Now after you added the security provider in your server action let's add the login functionality. Right click the security provider step (doesn't matter which security provider type you are using):
 
 ![](https://github.com/Wappler/docs/blob/master/img/login_1.jpg)
 
