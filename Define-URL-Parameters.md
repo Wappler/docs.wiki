@@ -1,4 +1,4 @@
-If you want to use URL parameters on the page - for example to filter a database query ir to show/hide specific page elements depending on URL parameter value you first need to define them in App Connect.
+If you want to use URL parameters on the page - for example to filter a database query or to show/hide specific page elements depending on URL parameter value you first need to define them in App Connect.
 Select App in the App Structure (1), make sure your App has an ID (2) and click the Define Query Params button:
 
 ![](https://github.com/Wappler/docs/blob/master/img/url_1.jpg)
