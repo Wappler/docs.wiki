@@ -1,4 +1,4 @@
-In order to insert common HTML Tags, such as div, span, article, aside etc. you need to switch to DOM Tree panel as App Structure panel is used to display only components. We will show you how add a span inside a button, then add some text and assign class to it. First, select the button in design view, and click the DOM Tree button:
+In order to insert common HTML Tags, such as div, span, article, aside etc. you need to switch to DOM Tree panel as App Structure panel is used to display only components. We will show you how add a span inside a button, then add some text and assign a class to it. First, select the button in design view, and click the DOM Tree button:
 
 ![](https://github.com/Wappler/docs/blob/master/img/span_1.jpg)
 
