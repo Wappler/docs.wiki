@@ -5,6 +5,7 @@
   * [Bootstrap 4 Integration](https://github.com/Wappler/docs/wiki/Bootstrap-4-Integration)
   * [Smart CSS Designer](https://github.com/Wappler/docs/wiki/Using-CSS-Designer)
   * [DOM Tree](https://github.com/Wappler/docs/wiki/DOM-Tree)
+  * [Import DW site definitions](https://github.com/Wappler/docs/wiki/Importing-DW-Site-Definitions)
 * [How-to Guides](https://github.com/Wappler/docs/wiki/How-to-Guides)
   * [Including App Connect](https://github.com/Wappler/docs/wiki/Adding-App-Connect)
   * [Including Bootstrap 4](https://github.com/Wappler/docs/wiki/Adding-Bootstrap-4)
