@@ -39,3 +39,32 @@ Just select the right amount for your needs:
 
 ![](https://github.com/Wappler/docs/blob/master/img/animate_8.jpg)
 
+The same way as you added an inview animation you can add an outview animation. It runs when the element leaves the viewport. Add new dynamic attribute:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_9.jpg)
+
+Open Animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_10.jpg)
+
+Select outview animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_11.jpg)
+
+And select the type of the outview animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_12.jpg)
+
+We select Zoom Out:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_13.jpg)
+
+And you are done. Your element will fade in on scroll, when it enters the veiwport and then it will zoom out when leaving the viewport:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_14.jpg)
+
+
+***
+
+The other type of animations available in Wappler are the ones applied to your repeat regions. First, create a repeat children region:
+
