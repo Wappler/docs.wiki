@@ -17,6 +17,7 @@
   * [Responsive Images](https://github.com/Wappler/docs/wiki/Responsive-Images)
   * [Using Animations](https://github.com/Wappler/docs/wiki/Using-Animations)
   * [Define URL Parameters](https://github.com/Wappler/docs/wiki/Define-URL-Parameters)
+  * [Dynamic Attributes](https://github.com/Wappler/docs/wiki/Dynamic-Attributes)
   * [Drag & Drop Elements](https://github.com/Wappler/docs/wiki/Drag-Elements)
   * [Inserting Common HTML Tags](https://github.com/Wappler/docs/wiki/Inserting-Common-HTML-Tags)
 * [Project Manager](https://github.com/Wappler/docs/wiki/Project-Manager)
