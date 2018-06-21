@@ -122,3 +122,20 @@ The Leave Animation is applied when filtering the records or when changing the c
 
 ![](https://github.com/Wappler/docs/blob/master/img/animate_27.jpg)
 
+We are going to add one more animation attribute to our repeat region elements. Add new dynamic attribute:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_28.jpg)
+
+Open Animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_29.jpg)
+
+And add Move Animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_30.jpg)
+
+The Move Animation makes the elements, left on the page after filtering the data source, move smoothly next to each other. Setup this animation settings as you need:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_30.jpg)
+
+And you are done!
