@@ -67,5 +67,6 @@ And you are done. Your element will fade in on scroll, when it enters the veiwpo
 
 ***
 
-The other type of animations available in Wappler are the ones applied to your repeat regions. First, create a repeat children region:
+### Enter/Leave and Move Animations
+The other type of animations available in Wappler are the ones applied to your repeat regions. First, create a repeat children region which repeats some elements on the page:
 
