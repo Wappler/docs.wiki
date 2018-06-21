@@ -68,5 +68,57 @@ And you are done. Your element will fade in on scroll, when it enters the veiwpo
 ***
 
 ### Enter/Leave and Move Animations
-The other type of animations available in Wappler are the ones applied to your repeat regions. First, create a repeat children region which repeats some elements on the page:
+The other type of animations available in Wappler are the ones applied to your repeat regions. 
+
+First, create a repeat children region which repeats some elements on the page. Make sure you've selected a value in the unique key field, usually this is the ID field of your data source:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_15.jpg)
+
+Then select the child element, which you are repeating:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_16.jpg)
+
+Add new dynamic attribute:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_17.jpg)
+
+Open Animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_18.jpg)
+
+And select Enter Animation. This animation is applied when the elements are rendered on the page:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_19.jpg)
+
+Select the animation type:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_20.jpg)
+
+Then set the animation duration (in milliseconds):
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_21.jpg)
+
+Set a delay if you want the elements to be animated one after another and not all at once. 100 milliseconds allows a nice smooth delay:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_22.jpg)
+
+You can enable the Random option if you want to animate the elements randomly instead of one after another:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_23.jpg)
+
+Now add another dynamic attribute: 
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_24.jpg)
+
+Open Animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_25.jpg)
+
+And add Leave Animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_26.jpg)
+
+The Leave Animation is applied when filtering the records or when changing the current page, i.e. when there is an event making some of the records disappear from your page. Setup the Leave Animation settings as you wish:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_27.jpg)
 
