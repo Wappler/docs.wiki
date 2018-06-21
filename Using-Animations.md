@@ -6,3 +6,36 @@ The enter/leave animations can be applied to your repeat regions, so that the re
 First we will show you how to use the inview animations. Open your page and select the element, which you want to animate:
 
 ![](https://github.com/Wappler/docs/blob/master/img/animate_1.jpg)
+
+You can also select it in the App Structure:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_2.jpg)
+
+Then add new dynamic attribute:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_3.jpg)
+
+Open the Animation menu:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_.jpg)
+
+And add inview animation:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_4.jpg)
+
+Open the Name dropdown in order to select the animation type:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_5.jpg)
+
+There are many different animation options available. Just select the one you need:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_6.jpg)
+
+Then select when to start the animation. 100% visible means, that the animation will start when the element is fully visible in the viewport, while 10% visible means that the animation starts when 10% of the element is in the viewport:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_7.jpg)
+
+Just select the right amount for your needs:
+
+![](https://github.com/Wappler/docs/blob/master/img/animate_8.jpg)
+
