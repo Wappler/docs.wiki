@@ -46,5 +46,44 @@ Click select and you are done. You can see your images rendered in Design View:
 
 ![](https://github.com/Wappler/docs/blob/master/img/imgsrc_11.jpg)
 
-### Binding dynamic href / Creating Dynamic Link
+### Creating Dynamic Link
 
+In order to add a dynamic link value you need to select your link/anchor button first, either in design view or in the App Structure:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_1.jpg)
+
+Then add new dynamic attribute:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_2.jpg)
+
+Open Links:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_3.jpg)
+
+And select Link:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_4.jpg)
+
+Click the dynamic data picker button for the dynamic link value:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_5.jpg)
+
+If your dynamic binding returns the whole link, then from the drop-down make sure Field is selected(1) and select your binding:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_6.jpg)
+
+If you need to mix static and dynamic data for the link, i.e. point to a page and pass an URL variable then select Template from the drop-down and enter the static part of your link manually:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_7.jpg)
+
+Then click after the static link and select your binding:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_8.jpg)
+
+Click the select button:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_9.jpg)
+
+And you are done. Now your links in the repeat region are dynamic, and point to the selected record ID:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_link_10.jpg)
