@@ -1,4 +1,6 @@
-Dynamic attributes in Wappler give you powerful option for dynamically binding attributes like - image sources, href attributes, names, input values etc. as well as show/hide or disable elements on the page, based on specific dynamic condition. 
+Dynamic attributes in Wappler give you powerful option for dynamically binding attributes like - image sources, href attributes, names, input values etc., as well as show/hide or disable elements on the page, based on specific dynamic condition. 
+* [Dynamic Image Source](https://github.com/Wappler/docs/wiki/Dynamic-Attributes#binding-dynamic-image-source)
+* 
 
 ### Binding dynamic image source
 
