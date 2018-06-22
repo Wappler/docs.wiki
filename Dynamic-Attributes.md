@@ -92,3 +92,50 @@ And you are done. Now your links in the repeat region are dynamic, and point to 
 
 You can show or hide different elements on the page depending different on dynamic expressions. In our case, we want to show the State drop-down only if the selected country is United States:
 
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_1.jpg)
+
+Select the element you want to show/hide(1) and add new dynamic attribute(2):
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_2.jpg)
+
+Open Display:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_3.jpg)
+
+And select Show:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_4.jpg)
+
+Click the dynamic data picker button, to select when to show the element:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_5.jpg)
+
+We want the state drop-down to depend on the country drop-down value, so we select value(1) under the country select and then we click the format data button(2):
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_6.jpg)
+
+Right click the country.value expression and click Operation:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_7.jpg)
+
+Open the operation drop-down(1) and select == (2):
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_8.jpg)
+
+Click the equals to field:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_9.jpg)
+
+And enter the value, when the state drop-down should be displayed. In our case the value should be - **us**:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_10.jpg)
+
+Click Select and you are done:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_11.jpg)
+
+Now the state drop-down will only be displayed, when the country is set to United States:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_show_12.jpg)
+
+The same way you can show/hide different elements, defining different expressions.
