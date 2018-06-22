@@ -90,4 +90,5 @@ And you are done. Now your links in the repeat region are dynamic, and point to 
 
 ### Show/Hide Elements with Dynamic Expressions
 
-You can show or hide different elements on the page depending different on dynamic expressions. Select the element which you want to show/hide:
+You can show or hide different elements on the page depending different on dynamic expressions. In our case, we want to show the State drop-down only if the selected country is United States:
+
