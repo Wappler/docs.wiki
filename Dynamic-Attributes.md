@@ -139,3 +139,9 @@ Now the state drop-down will only be displayed, when the country is set to Unite
 ![](https://github.com/Wappler/docs/blob/master/img/dyn_show_12.jpg)
 
 The same way you can show/hide different elements, defining different expressions.
+
+### Dynamic CSS Class
+
+You can apply different dynamic CSS Classes to your elements, depending on different conditions. In our example we will apply a custom class if a value returned by our database query is less than 5000.
+
+We have a dynamic table, listing our products:
