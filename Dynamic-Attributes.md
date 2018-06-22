@@ -145,3 +145,52 @@ The same way you can show/hide different elements, defining different expression
 You can apply different dynamic CSS Classes to your elements, depending on different conditions. In our example we will apply a custom class if a value returned by our database query is less than 5000.
 
 We have a dynamic table, listing our products:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_1.jpg)
+
+We want to add a custom class to the table row. Select the row:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_2.jpg)
+
+Add new dynamic attribute:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_3.jpg)
+
+Open Styling:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_4.jpg)
+
+And select Class Toggle:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_5.jpg)
+
+Enter the class name that should be applied:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_6.jpg)
+
+Then click the dynamic data picker button, to setup the condition:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_7.jpg)
+
+We select the binding which returns the quantity from our database(1) and then we click the format data button (2):
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_8.jpg)
+
+Right click the expression and select operation:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_9.jpg)
+
+Open the Operation drop-down and select less than **<**
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_10.jpg)
+
+Enter a value to compare with, in our case we want to check if the quantity is less than 5000:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_12.jpg)
+
+Click Select and you are done:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_class_13.jpg)
+
+You can see our custom class applied to the table rows based on the condition we set. This way you can apply multiple classes based on multiple conditions.
+
