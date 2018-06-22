@@ -87,3 +87,7 @@ Click the select button:
 And you are done. Now your links in the repeat region are dynamic, and point to the selected record ID:
 
 ![](https://github.com/Wappler/docs/blob/master/img/dyn_link_10.jpg)
+
+### Show/Hide Elements with Dynamic Expressions
+
+You can show or hide different elements on the page depending different on dynamic expressions. Select the element which you want to show/hide:
