@@ -47,3 +47,5 @@
   * [Secure the Server Actions](https://github.com/Wappler/docs/wiki/Secure-Data-APIs)
   * [Log Out Users](https://github.com/Wappler/docs/wiki/Log-Out-Users)
   * [Get Logged User Details](https://github.com/Wappler/docs/wiki/Getting-Logged-User-Details)
+* [Mobile Apps](https://github.com/Wappler/docs/wiki/Mobile-Apps)
+  * [Create Mobile App Project](#)
