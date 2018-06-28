@@ -51,3 +51,4 @@ Then navigate to App Structure tree, where you can find all the components and t
 
 ![](https://github.com/Wappler/docs/blob/master/img/mobile_13.jpg)
 
+That's your first mobile app project. The kitchen sink template is a great place to get started, as it has a lot examples for all Framework7 components.
