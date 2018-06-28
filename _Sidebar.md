@@ -49,3 +49,4 @@
   * [Get Logged User Details](https://github.com/Wappler/docs/wiki/Getting-Logged-User-Details)
 * [Mobile Apps](https://github.com/Wappler/docs/wiki/Mobile-Apps)
   * [Create Mobile App Project](https://github.com/Wappler/docs/wiki/Setup-New-Mobile-Project)
+  * [Including Framework 7](https://github.com/Wappler/docs/wiki/Including-Framework-7)
