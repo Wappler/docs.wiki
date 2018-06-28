@@ -37,6 +37,7 @@
   * [Formatting Dynamic Data](https://github.com/Wappler/docs/wiki/Formatting-Data)
   * [Filter Data with Text Input](https://github.com/Wappler/docs/wiki/Filtering-Database-Query-with-a-Text-Input)
   * [Dynamic Select Menu](https://github.com/Wappler/docs/wiki/Dynamic-Select-Menu)
+  * [Dynamic Sortable Table](https://github.com/Wappler/docs/wiki/Dynamic-Sortable-Table)
   * [Server Side Includes (SSI)](https://github.com/Wappler/docs/wiki/Server-Side-Includes-(SSI))
   * [Insert Database Records](https://github.com/Wappler/docs/wiki/Insert-Database-Record)
 * [Security & Login](https://github.com/Wappler/docs/wiki/Security-and-Login)
