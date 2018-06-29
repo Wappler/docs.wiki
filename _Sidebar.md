@@ -50,3 +50,4 @@
 * [Mobile Apps](https://github.com/Wappler/docs/wiki/Mobile-Apps)
   * [Create Mobile App Project](https://github.com/Wappler/docs/wiki/Setup-New-Mobile-Project)
   * [Including Framework 7](https://github.com/Wappler/docs/wiki/Including-Framework-7)
+  * [Cordova Mobile Platforms](https://github.com/Wappler/docs/wiki/Platform-Management)
