@@ -118,3 +118,47 @@ Bind the query parameter called offset which we just created:
 We right click the table, displaying our records:
 
 ![](https://github.com/Wappler/docs/blob/master/img/paging_30.jpg)
+
+Select insert after:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_31.jpg)
+
+Open Generators:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_32.jpg)
+
+And select paging generator:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_33.jpg)
+
+Select the data source for the generator:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_34.jpg)
+
+This is our paged query, located in the server connect component:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_35.jpg)
+
+Setup the paging appearance options:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_36.jpg)
+
+Then enable the state manager option:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_37.jpg)
+
+Open the state manager drop-down and select the state management component which we created:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_38.jpg)
+
+Then select the offset query parameter from the offset menu:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_39.jpg)
+
+Click the Ok button:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_40.jpg)
+
+You can see the paging in design view and in the app structure. It can be edited by clicking the Run button:
+
+![](https://github.com/Wappler/docs/blob/master/img/paging_41.jpg)
