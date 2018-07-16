@@ -60,6 +60,22 @@ Click save:
 
 ![](https://github.com/Wappler/docs/blob/master/img/dyn_tbl_17.jpg)
 
+Then select your server action and in the properties panel, under input parameters, select the dynamic data picker for the sort parameter:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_tbl_33.jpg)
+
+Pick the sort query parameter we just defined(1) and click save(2):
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_tbl_34.jpg)
+
+We do the same for the Dir parameter:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_tbl_35.jpg)
+
+Select the dir query parameter for it:
+
+![](https://github.com/Wappler/docs/blob/master/img/dyn_tbl_36.jpg)
+
 And then click the add button, where you want to insert the table:
 
 ![](https://github.com/Wappler/docs/blob/master/img/dyn_tbl_18.jpg)
