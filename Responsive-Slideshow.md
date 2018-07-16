@@ -61,3 +61,5 @@ Select the slideshow component, and setup the navigation options - you can show 
 ![](https://github.com/Wappler/docs/blob/master/img/slideshow_15.jpg)
 
 You can preview the results in Design view.
+
+NEXT: [Learn how to add different Transition Effects to your Slideshow.](https://github.com/Wappler/docs/wiki/Slideshow-Transitions)
