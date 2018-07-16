@@ -30,6 +30,7 @@
   * [Using Cards](https://github.com/Wappler/docs/wiki/Cards)
   * [Working with Forms](https://github.com/Wappler/docs/wiki/Bootstrap-4-Forms)
   * [Using Modals](https://github.com/Wappler/docs/wiki/Bootstrap-4-Modals)
+* [Image Galleries & Slideshows](https://github.com/Wappler/docs/wiki/Image-Galleries-and-Slideshows)
 * [Server-side Components](https://github.com/Wappler/docs/wiki/Server-Side-Components)
   * [Connecting to a Database](https://github.com/Wappler/docs/wiki/Connecting-to-a-Database)
   * [Creating Database Queries](https://github.com/Wappler/docs/wiki/Creating-Database-Queries)
