@@ -34,6 +34,7 @@
   * [Slideshow Transitions](https://github.com/Wappler/docs/wiki/Slideshow-Transitions)
   * [Using Lightbox](https://github.com/Wappler/docs/wiki/Using-Lightbox)
   * [Using Animations](https://github.com/Wappler/docs/wiki/Using-Animations)
+  * [Page Preloader](https://github.com/Wappler/docs/wiki/Page-Preloader)
 * [Server-side Components](https://github.com/Wappler/docs/wiki/Server-Side-Components)
   * [Connecting to a Database](https://github.com/Wappler/docs/wiki/Connecting-to-a-Database)
   * [Creating Database Queries](https://github.com/Wappler/docs/wiki/Creating-Database-Queries)
