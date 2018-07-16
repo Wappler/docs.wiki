@@ -33,6 +33,7 @@
 * [Image Galleries & Slideshows](https://github.com/Wappler/docs/wiki/Image-Galleries-and-Slideshows)
   * [Responsive Slideshow](https://github.com/Wappler/docs/wiki/Responsive-Slideshow)
   * [Slideshow Transitions](https://github.com/Wappler/docs/wiki/Slideshow-Transitions)
+  * [Using Lightbox](https://github.com/Wappler/docs/wiki/Using-Lightbox)
 * [Server-side Components](https://github.com/Wappler/docs/wiki/Server-Side-Components)
   * [Connecting to a Database](https://github.com/Wappler/docs/wiki/Connecting-to-a-Database)
   * [Creating Database Queries](https://github.com/Wappler/docs/wiki/Creating-Database-Queries)
