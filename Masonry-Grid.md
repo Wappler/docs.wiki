@@ -1,7 +1,7 @@
 You know it can be a real problem to create a layout based on columns when you are using elements with different heights in each row. You can see that the elements are not properly aligned. This is where the app connect masonry is really helpful.
 You can use App Connect Masonry with static or dynamic content.
 
-### Static Content 
+### Masonry with Static Content 
 We added App Connect and Bootstrap 4 on our page and built a simple layout with a row and columns with images. As you can see they don't look good because of the different heights:
 
 ![](https://github.com/Wappler/docs/blob/master/img/masonry_1.jpg)
@@ -30,3 +30,4 @@ You can see the results in Design View:
 
 ![](https://github.com/Wappler/docs/blob/master/img/masonry_7.jpg)
 
+### Masonry with Dynamic Content 
