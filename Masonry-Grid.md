@@ -31,3 +31,31 @@ You can see the results in Design View:
 ![](https://github.com/Wappler/docs/blob/master/img/masonry_7.jpg)
 
 ### Masonry with Dynamic Content 
+
+If you are using a dynamic data source to show images on the page - the same problem appears when the images have different heights:
+
+![](https://github.com/Wappler/docs/blob/master/img/masonry_8.jpg)
+
+Select the repeat children component in the app structure:
+
+![](https://github.com/Wappler/docs/blob/master/img/masonry_9.jpg)
+
+And then click Make Masonry:
+
+![](https://github.com/Wappler/docs/blob/master/img/masonry_10.jpg)
+
+We enable the animation options. This way the elements get nicely animated on resize:
+
+![](https://github.com/Wappler/docs/blob/master/img/masonry_11.jpg)
+
+Then we setup the columns of the masonry grid for different screens. Just enter the number of the columns which you need for small, medium, large and extra large screens:
+
+![](https://github.com/Wappler/docs/blob/master/img/masonry_12.jpg)
+
+Do the same for gutter options. Here we enter 15 as a default value and leave the rest empty, so that gutter size of 15px will be applied to all of them:
+
+![](https://github.com/Wappler/docs/blob/master/img/masonry_13.jpg)
+
+You can see the results in Design View:
+
+![](https://github.com/Wappler/docs/blob/master/img/masonry_14.jpg)
