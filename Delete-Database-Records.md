@@ -47,3 +47,57 @@ Open database actions:
 And add Database Delete:
 
 ![](https://github.com/Wappler/docs/blob/master/img/delete_12.jpg)
+
+Click the Delete Options button:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_13.jpg)
+
+Select the table, you want to delete records from. Usually it is the same as the one, which you are using for the repeat region on your page:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_14.jpg)
+
+Select the ID column of your database table:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_15.jpg)
+
+Set the operator to "equal":
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_16.jpg)
+
+And click the dynamic data picker for its value:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_17.jpg)
+
+Select the "deleteid" POST Variable(1) which we created and click the select button(2):
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_18.jpg)
+
+Click OK:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_19.jpg)
+
+Save your server action:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_20.jpg)
+
+On our page we are using a dynamic table, so we will add another column to it where we will place the delete button. If you are not using dynamic table but just a regular repeat region you can skip the following steps related to adding a new column. 
+
+We select the table in app structure(1) and click the run button(2):
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_21.jpg)
+
+Click the add new column button:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_22.jpg)
+
+Add a name to it, it will be displayed in the table header:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_23.jpg)
+
+Click OK:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_24.jpg)
+
+Here's our new column:
+
+![](https://github.com/Wappler/docs/blob/master/img/delete_25.jpg)
