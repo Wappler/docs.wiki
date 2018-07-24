@@ -4,6 +4,6 @@ First, we need to create a server action. Open the server connect panel and clic
 
 ![](https://github.com/Wappler/docs/blob/master/img/url_filter_1.jpg)
 
-We call it product details:
+We call it product_details:
 
 ![](https://github.com/Wappler/docs/blob/master/img/url_filter_2.jpg)
