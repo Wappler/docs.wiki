@@ -75,3 +75,57 @@ And click the dynamic data picker for the filter value:
 Select the GET variable we created - productid:
 
 ![](https://github.com/Wappler/docs/blob/master/img/url_filter_19.jpg)
+
+Then click ok:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_20.jpg)
+
+Save your server action and close the server connect panel as we won't need it anymore: 
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_21.jpg)
+
+In App Structure [define your URL parameter using the query manager](https://github.com/Wappler/docs/blob/master/img/url_filter_1.jpg):
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_22.jpg)
+
+Then add new component:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_23.jpg)
+
+Open the data menu:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_24.jpg)
+
+Select Server Connect:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_25.jpg)
+
+And click the select server action button:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_26.jpg)
+
+Select your server action:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_27.jpg)
+
+Under Input parameters, you will see the GET variable which you defined in the server action. Ours is called productid - click the dynamic data picker to assign a dynamic value to it:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_28.jpg)
+
+Under query select the URL parameter you defined:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_29.jpg)
+
+Then on your page, double click where you want to show the dynamic data:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_30.jpg)
+
+Click the dynamic data picker button:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_31.jpg)
+
+And select the data you need here, from your server action:
+
+![](https://github.com/Wappler/docs/blob/master/img/url_filter_32.jpg)
+
+That's it your data will be filtered using the URL parameter's value and you will see it on the page.
