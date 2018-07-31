@@ -42,6 +42,7 @@
   * [Binding Data on the Page](https://github.com/Wappler/docs/wiki/Displaying-Dynamic-Data-on-your-Pages)
   * [Formatting Dynamic Data](https://github.com/Wappler/docs/wiki/Formatting-Data)
   * [Filter Data with Text Input](https://github.com/Wappler/docs/wiki/Filtering-Database-Query-with-a-Text-Input)
+  * [Filter Data with URL Param](https://github.com/Wappler/docs/wiki/Filtering-Database-Query-with-an-URL-Parameter)
   * [Dynamic Select Menu](https://github.com/Wappler/docs/wiki/Dynamic-Select-Menu)
   * [Dynamic Sortable Table](https://github.com/Wappler/docs/wiki/Dynamic-Sortable-Table)
   * [Dynamic Paging](https://github.com/Wappler/docs/wiki/Dynamic-Paging)
