@@ -1,0 +1,1 @@
+You can validate your form fields using the validation options available in the properties panel.
