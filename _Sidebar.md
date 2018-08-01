@@ -57,6 +57,7 @@
   * [Log Out Users](https://github.com/Wappler/docs/wiki/Log-Out-Users)
   * [Get Logged User Details](https://github.com/Wappler/docs/wiki/Getting-Logged-User-Details)
 * [Form & Data Validation](https://github.com/Wappler/docs/wiki/Form-&-Data-Validation)
+  * [Validating Forms](https://github.com/Wappler/docs/wiki/Apply-Validation-to-Forms)
 * [Mobile Apps](https://github.com/Wappler/docs/wiki/Mobile-Apps)
   * [Create Mobile App Project](https://github.com/Wappler/docs/wiki/Setup-New-Mobile-Project)
   * [Including Framework 7](https://github.com/Wappler/docs/wiki/Including-Framework-7)
