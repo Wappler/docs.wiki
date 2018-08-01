@@ -59,6 +59,7 @@
 * [Form & Data Validation](https://github.com/Wappler/docs/wiki/Form-&-Data-Validation)
   * [Validating Forms](https://github.com/Wappler/docs/wiki/Apply-Validation-to-Forms)
   * [Server-Side Validation](https://github.com/Wappler/docs/wiki/Server-Side-Validation)
+  * [Check if Record Exists](https://github.com/Wappler/docs/wiki/Check-if-record-exists-in-the-database-on-insert)
 * [Mobile Apps](https://github.com/Wappler/docs/wiki/Mobile-Apps)
   * [Create Mobile App Project](https://github.com/Wappler/docs/wiki/Setup-New-Mobile-Project)
   * [Including Framework 7](https://github.com/Wappler/docs/wiki/Including-Framework-7)
