@@ -49,6 +49,7 @@
   * [Server Side Includes (SSI)](https://github.com/Wappler/docs/wiki/Server-Side-Includes)
   * [Insert Database Record](https://github.com/Wappler/docs/wiki/Insert-Database-Record)
   * [Delete Database Record](https://github.com/Wappler/docs/wiki/Delete-Database-Records)
+  * [JSON Data Sources](https://github.com/Wappler/docs/wiki/Working-with-JSON-Data)
 * [Security & Login](https://github.com/Wappler/docs/wiki/Security-and-Login)
   * [Setup Site Security](https://github.com/Wappler/docs/wiki/Setting-Site-Security-Settings)
   * [Create Log In Page](https://github.com/Wappler/docs/wiki/Create-Log-In-Page)
