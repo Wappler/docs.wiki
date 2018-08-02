@@ -1,0 +1,1 @@
+You can send form data to email thanks to the mailer component integrated in Wappler.
