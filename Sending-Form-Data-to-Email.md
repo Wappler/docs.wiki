@@ -88,4 +88,64 @@ Enter the recipient name and email:
 
 ![](https://github.com/Wappler/docs/blob/master/img/form_to_email_22.jpg)
 
-And cl
+Now lets bind the textarea content to the content of the mail. Click the pencil icon next to the content field:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_23.jpg)
+
+Then select the dynamic data picker:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_24.jpg)
+
+Select the textarea and click the select button:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_25.jpg)
+
+Click the save button:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_26.jpg)
+
+Save your server action:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_27.jpg)
+
+Then in App Structure panel select your form:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_28.jpg)
+
+Change the handler to DMXzone Server Connect:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_29.jpg)
+
+Select a server action for your form:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_30.jpg)
+
+Here select the server action which we just created:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_31.jpg)
+
+And you are done. Now, additionally you can run some event when the form has been successfully submitted. Add new dynamic event:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_32.jpg)
+
+Select server connect:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_33.jpg)
+
+And select on success:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_34.jpg)
+
+And click the dynamic action picker icon:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_35.jpg)
+
+Under Server Connect Form (your email form) select Reset (1) and add this action (2):
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_36.jpg)
+
+Click Select:
+
+![](https://github.com/Wappler/docs/blob/master/img/form_to_email_37.jpg)
+
+And that's all. Your form will send the email, and the fields will be cleared. You can add as many dynamic events as you like, such as: show an alert, redirect to another page etc.
