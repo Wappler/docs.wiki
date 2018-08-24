@@ -48,13 +48,13 @@ And change its method to POST:
 
 ![](https://github.com/Wappler/docs/blob/master/img/login_11.jpg)
 
-Then, open the Handler menu (1) and select DMXzone Server Connect (2). This is where we connect the form with the back-end, which expects the values of our form fields:
+Then click the Make Server Connect Form button. This is how we connect the form with the back-end, which expects the values of our form fields:
 
-![](https://github.com/Wappler/docs/blob/master/img/login_12.jpg)
+![](https://github.com/Wappler/docs/blob/master/img/login_12_1.jpg)
 
 Click the select server action button:
 
-![](https://github.com/Wappler/docs/blob/master/img/login_13.jpg)
+![](https://github.com/Wappler/docs/blob/master/img/login_13_1.jpg)
 
 And select the login server action:
 
