@@ -79,7 +79,7 @@ Style your Navbar by setting up the theme:
 
 ![](https://github.com/Wappler/docs/blob/master/img/navbar_17.jpg)
 
-Choose on which device size it should be expanded. Just click on the device icon, and check the expand checkbox:
+Choose on which device size the navbar should be expanded. Just click on the device icon, and check the expand checkbox. NOTE: If you want to have the menu collapsed on all screens i.e. to see the "hamburger" icon on all screens, just remove the expanded option for all the screen sizes.
 
 ![](https://github.com/Wappler/docs/blob/master/img/navbar_18.jpg)
 
