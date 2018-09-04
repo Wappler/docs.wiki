@@ -48,6 +48,7 @@
   * [Dynamic Paging](https://github.com/Wappler/docs/wiki/Dynamic-Paging)
   * [Server Side Includes (SSI)](https://github.com/Wappler/docs/wiki/Server-Side-Includes)
   * [Insert Database Record](https://github.com/Wappler/docs/wiki/Insert-Database-Record)
+  * [Get Inserted Record ID](https://github.com/Wappler/docs/wiki/Get-Inserted-Record-ID)
   * [Delete Database Record](https://github.com/Wappler/docs/wiki/Delete-Database-Records)
   * [JSON Data Sources](https://github.com/Wappler/docs/wiki/Working-with-JSON-Data)
   * [Send Form to Email](https://github.com/Wappler/docs/wiki/Sending-Form-Data-to-Email)
