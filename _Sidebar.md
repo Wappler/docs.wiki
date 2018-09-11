@@ -52,6 +52,7 @@
   * [Delete Database Record](https://github.com/Wappler/docs/wiki/Delete-Database-Records)
   * [JSON Data Sources](https://github.com/Wappler/docs/wiki/Working-with-JSON-Data)
   * [Send Form to Email](https://github.com/Wappler/docs/wiki/Sending-Form-Data-to-Email)
+  * [Debugging Problems](https://github.com/Wappler/docs/wiki/Debugging-Problems)
 * [Security & Login](https://github.com/Wappler/docs/wiki/Security-and-Login)
   * [Setup Site Security](https://github.com/Wappler/docs/wiki/Setting-Site-Security-Settings)
   * [Create Log In Page](https://github.com/Wappler/docs/wiki/Create-Log-In-Page)
